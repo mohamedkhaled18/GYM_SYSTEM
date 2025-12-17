@@ -1,0 +1,6 @@
+id,username,password,role
+10,coach1,coachpass,COACH
+15,admin1,adminpass,ADMIN
+256,admin2,adminpass2,ADMIN
+14,memberBob,bob123,MEMBER
+12,memberJohn,j123,MEMBER
